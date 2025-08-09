@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhai Chara — </title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Simple, friendly stylesheet for a "Bhai Chara" landing page */
+    :root{
+      --bg: #f7fbf9;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #2b8a7e; /* friendly teal */
+      --accent-2: #6dd3c7; /* lighter */
+      --glass: rgba(255,255,255,0.6);
+      --radius: 14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, var(--bg), #eef9f7 60%);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+    }
+
+    .container{
+      max-width:980px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:28px;
+      align-items:start;
+    }
+
+    header.brand{
+      grid-column:1 / -1;
+      display:flex;
+      align-items:center;
+      gap:18px;
+      margin-bottom:6px;
+    }
+
+    .logo{
+      width:72px;
+      height:72px;
+      border-radius:18px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:22px;
+      box-shadow: 0 6px 20px rgba(43,138,126,0.18);
+    }
+
+    h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing: -0.2px;
+    }
+
+    p.lead{
+      margin:6px 0 20px 0;
+      color:var(--muted);
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow: 0 6px 24px rgba(12,18,20,0.06);
+    }
+
+    /* Left column hero */
+    .hero{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .greeting{
+      font-size:18px;
+      color:#08363a;
+      font-weight:600;
+    }
+
+    .name-row{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      margin-top:6px;
+    }
+
+    label{font-size:13px;color:var(--muted)}
+
+    input[type="text"]{
+      flex:1;
+      padding:12px 14px;
+      font-size:15px;
+      border-radius:10px;
+      border:1px solid #e6eef0;
+      background:linear-gradient(180deg, #ffffff, #fcffff);
+      outline:none;
+    }
+
+    .cta-row{
+      display:flex;
+      gap:12px;
+      margin-top:12px;
+    }
+
+    .btn{
+      border:0;
+      padding:11px 16px;
+      border-radius:10px;
+      font-weight:600;
+      cursor:pointer;
+      background:var(--accent);
+      color:white;
+      box-shadow: 0 8px 18px rgba(43,138,126,0.18);
+    }
+
+    .btn.ghost{
+      background:transparent;
+      color:var(--accent);
+      border:1px solid rgba(43,138,126,0.12);
+      box-shadow:none;
+    }
+
+    /* Right column: card with quick links */
+    .side-list{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .item{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .avatar{
+      width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,#fff,#f1fbf9);
+      display:inline-flex;align-items:center;justify-content:center;border:1px solid #edf8f6;
+    }
+
+    .meta{font-size:14px}
+    .meta strong{display:block;color:#082c2a}
+    .meta small{color:var(--muted)}
+
+    footer.note{
+      grid-column:1 / -1;
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+
+    /* responsive */
+    @media (max-width:920px){
+      .container{grid-template-columns:1fr;}
+      .logo{width:60px;height:60px;font-size:20px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="brand">
+      <div class="logo">B</div>
+      <div>
+        <h1>Bhai Chara</h1>
+        <p class="lead">A small friendly space for brotherhood, support, and moments that matter.</p>
+      </div>
+    </header>
+
+    <section class="card hero">
+      <div>
+        <div class="greeting">Welcome to Bhai Chara</div>
+        <div style="margin-top:8px;color:var(--muted)">Fill your name in the box below. Leave it blank now if you want — you asked to fill it yourself later.</div>
+      </div>
+
+      <div class="name-row">
+        <div style="flex:0 0 90px;">
+          <label for="name">Name</label>
+        </div>
+        <!-- Name input left empty so you can type your name later -->
+        <input id="name" type="text" placeholder="" aria-label="Your name" />
+      </div>
+
+      <div class="cta-row">
+        <button class="btn" onclick="alert('This is a demo page — replace this action with your own.')">Join Bhai Chara</button>
+        <button class="btn ghost" onclick="document.getElementById('name').value = ''">Clear</button>
+      </div>
+
+      <hr style="border:none;border-top:1px solid #eef7f6;margin:18px 0;">
+
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;">
+        <div class="card" style="padding:12px">
+          <strong>Brotherhood</strong>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">A place to share, help, and grow together.</p>
+        </div>
+        <div class="card" style="padding:12px">
+          <strong>Events</strong>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Meetups, small gatherings, and support sessions.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted);font-size:13px">Tip: open this file in a browser. Edit the placeholder value in the input or type directly when you want to personalize the page.</div>
+    </section>
+
+    <aside class="side-list">
+      <div class="card item">
+        <div class="avatar">🤝</div>
+        <div class="meta"><strong>Get Support</strong><small>Find someone to talk to — message a brother.</small></div>
+      </div>
+
+      <div class="card item">
+        <div class="avatar">📅</div>
+        <div class="meta"><strong>Upcoming</strong><small>Join the next meetup or online chat.</small></div>
+      </div>
+
+      <div class="card item">
+        <div class="avatar">📣</div>
+        <div class="meta"><strong>Announcements</strong><small>News, updates, and special calls.</small></div>
+      </div>
+    </aside>
+
+    <footer class="note">Made with respect and friendship — Bhai Chara.</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+style>
+    /* Basic reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+    body{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:40px;background:#f5f7fb;color:#202124}
+
+    /* Center area */
+    .logo{margin-top:60px;margin-bottom:24px}
+    .logo img{height:80px}
+
+    .search-wrap{width:100%;max-width:720px;}
+    .search-box{display:flex;align-items:center;background:#fff;border:1px solid #dfe1e5;padding:12px 16px;border-radius:24px;box-shadow:0 1px 6px rgba(32,33,36,0.08)}
+    .search-box input{flex:1;border:0;outline:none;font-size:18px}
+    .search-box button{background:none;border:0;color:#5f6368;font-weight:600;padding-left:12px;cursor:pointer}
+
+    .buttons{margin-top:18px;display:flex;gap:12px}
+    .btn{background:#f8f9fa;border:1px solid #f1f3f4;padding:10px 16px;border-radius:4px;cursor:pointer}
+
+    .results{margin-top:36px;width:100%;max-width:720px}
+    .result{background:#fff;padding:16px;border-radius:8px;margin-bottom:12px;border:1px solid #e8e8e8}
+    .result a{color:#1a0dab;font-size:18px;text-decoration:none}
+    .result .link{color:#006621;font-size:14px;margin-bottom:6px}
+    .snippet{color:#4d4d4d;margin-top:6px}
+
+    .meta{color:#70757a;font-size:13px;margin-bottom:6px}
+
+    footer{margin-top:40px;color:#70757a}
+
+    @media(max-width:520px){.logo img{height:60px}}
+  </style>
